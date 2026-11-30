@@ -1,29 +1,21 @@
+<div align="center">
 
-## Web Development
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m kurowa"></picture>
 
-[![My Skills](https://skillicons.dev/icons?i=cs,python)](https://skillicons.dev)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="40.086%" alt=""></picture><a href="https://kurowa.wtf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="19.826%" alt="globe_uk"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="40.086%" alt=""></picture>
 
-## Development
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-[![My Skills](https://skillicons.dev/icons?i=cs,cpp,python)](https://skillicons.dev)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-## Development Tools 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,linux,discord,mongodb)](https://skillicons.dev)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-## Other Skills
-[![My Skills](https://skillicons.dev/icons?i=blender)](https://skillicons.dev)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-## Currently Learning
-[![My Skills](https://skillicons.dev/icons?i=cpp,c,html,css,js,ts,)](https://skillicons.dev)
+<a href="https://example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/bxt913?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-![Snake animation](https://github.com/bxt913/contribution_snake/blob/main/dist/github-contribution-grid-snake.svg)
+<a href="https://metawka.github.io/expressive-profile/?from=bxt913"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-## Recent Activity
-<!--START_SECTION:activity-->
-1. 🗣 Commented on [#2](https://github.com/bxt913/Blitz-Tag-Backend/issues/2#issuecomment-6723453482) in [bxt913/Blitz-Tag-Backend](https://github.com/bxt913/Blitz-Tag-Backend)
-2. ❗ Opened issue [#2](https://github.com/sirkingbinx/gorilla-tag-update-tracker/issues/2) in [sirkingbinx/gorilla-tag-update-tracker](https://github.com/sirkingbinx/gorilla-tag-update-tracker)
-3. 🗣 Commented on [#3](https://github.com/ehkogh/OpenPhoton/issues/3#issuecomment-6355081902) in [ehkogh/OpenPhoton](https://github.com/ehkogh/OpenPhoton)
-4. 🔒 Closed issue [#3](https://github.com/ehkogh/OpenPhoton/issues/3) in [ehkogh/OpenPhoton](https://github.com/ehkogh/OpenPhoton)
-5. 🗣 Commented on [#14](https://github.com/heycanihavethis/Poison/issues/14#issuecomment-6334439714) in [heycanihavethis/Poison](https://github.com/heycanihavethis/Poison)
-<!--END_SECTION:activity-->
+</div>
