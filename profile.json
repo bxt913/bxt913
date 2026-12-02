@@ -65,8 +65,8 @@
             "label": "C++"
           },
           {
-            "icon": "brand:python",
-            "label": "Python"
+            "icon": "brand:java",
+            "label": "Java"
           }
         ]
       },
