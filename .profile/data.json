@@ -1,8 +1,8 @@
 {
- "key": "20cc780e",
+ "key": "cb32c5f0",
  "stars": 7,
- "contributions": 362,
- "repos": 17,
+ "contributions": 360,
+ "repos": 15,
  "followers": 26,
  "languages": [
   [
@@ -116,9 +116,13 @@
    {
     "c": 4,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -191,24 +195,6 @@
    "fork": true,
    "stars": 0,
    "language": "Lua",
-   "topics": []
-  },
-  {
-   "name": "contribution_snake",
-   "url": "https://github.com/bxt913/contribution_snake",
-   "text": "This automatically converts your contribution graph into a snake animation. The snake will eat your contributions. Also, this will update it everyday.",
-   "fork": true,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "Roblox-C-External-by-Foulz",
-   "url": "https://github.com/bxt913/Roblox-C-External-by-Foulz",
-   "text": "Advanced C# External, amazing codebase",
-   "fork": true,
-   "stars": 0,
-   "language": "C#",
    "topics": []
   },
   {
